@@ -1,0 +1,6 @@
+{
+  "name": "AddressAutocomplete",
+  "id": "addressautocomplete",
+  "description": "AddressAutocomplete - Uses OpenStreetMap (Nominatim) for address lookup",
+  "version": "1.0.0"
+}
